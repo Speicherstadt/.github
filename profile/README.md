@@ -82,12 +82,23 @@ Betreibt alle Apps an einer Stelle: installieren, aktualisieren, sichern und üb
 <a href="https://speicherstadt.org/steuerzentrale/"><b>Webseite</b></a> · <a href="https://speicherstadt.org/steuerzentrale/demo/"><b>Demo</b></a> <img src="https://img.shields.io/badge/In%20Entwicklung-d0683f" alt="In Entwicklung" align="right">
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Speicherstadt/abgeholt/stargazers"><img src="https://img.shields.io/github/stars/Speicherstadt/abgeholt?style=flat&label=&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2Y1YzQ1MSIgZD0iTTggLjhsMi4yIDQuNiA1IC43LTMuNiAzLjUuOSA1TDggMTIuMmwtNC41IDIuNC45LTVMLjggNi4xbDUtLjd6Ii8%2BPC9zdmc%2B&labelColor=444&color=555" alt="Sterne auf GitHub" align="right"></a><img src="icons/abgeholt.svg" width="28" height="28" alt="" align="top">&nbsp; <a href="https://github.com/Speicherstadt/abgeholt">Abgeholt</a></h3>
+<b>Rechnungen aus Online-Portalen abholen</b><br>
+Holt Rechnungen von Amazon, eBay, GitHub, Cloudflare, Handyvertrag und Co. selbst ab, im Browser oder per API, und gibt sie an Haben oder jede andere App weiter. Die Alternative zu GetMyInvoices, ohne Abo.<br><br>
+<a href="https://speicherstadt.org/abgeholt/"><b>Webseite</b></a> <img src="https://img.shields.io/badge/In%20Entwicklung-d0683f" alt="In Entwicklung" align="right">
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ## Gebaut, um zusammenzuspielen
 
 - **Einmal anmelden:** Schreibzeug nutzt die Konten von Kontext und öffnet dort Anhänge und Dokumente.
 - **E-Rechnung durchgängig:** Haben und Schreibzeug lesen und schreiben ZUGFeRD mit demselben Code.
+- **Belege ohne Abtippen:** Abgeholt holt Rechnungen aus Online-Portalen und legt sie in Haben als Beleg an.
 - **Jedes Teil auch allein:** Du nimmst nur, was du brauchst.
 
 ## Grundsätze
