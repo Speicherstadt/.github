@@ -104,7 +104,7 @@ Holt Rechnungen von Amazon, eBay, GitHub, Cloudflare, Handyvertrag und Co. selbs
 ## Grundsätze
 
 - 📂 **Deine Daten bleiben bei dir:** auf deinem Server, in offenen Formaten, kein Cloud-Abo.
-- 🔓 **Open Source:** Du kannst den Code lesen, betreiben und verbessern.
+- 🔓 **Open Source:** Du kannst den Code lesen, betreiben und verbessern. Den Code der Lagerhäuser gibt es auch auf [git.speicherstadt.org](https://git.speicherstadt.org/speicherstadt), als Spiegel unabhängig von GitHub und nur zum Lesen. Entwickelt wird hier auf GitHub: Issues und Pull Requests bitte hier.
 - 💶 **Keine Kosten pro Nutzer:** Ob 5 oder 500 Leute, der Server ist derselbe.
 - 🇩🇪 **Für den deutschen Alltag:** GoBD, ELSTER, E-Rechnung, GAEB, amtliche Koordinaten.
 - 🐳 **Läuft mit Docker:** auf jedem Linux-Server, NAS oder Mini-PC.
