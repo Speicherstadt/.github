@@ -15,9 +15,8 @@
 Die Speicherstadt war ein Freihafen: Waren lagerten dort sicher, ohne fremden Zoll. Diese
 Organisation ist das für Software.
 
-Die Karten werden gerade neu gemischt. Was früher nur große Anbieter mit Hunderten Entwicklern
-bauen konnten, schafft heute eine kleine Gemeinschaft mit guten Werkzeugen und KI-Agenten, wenn
-sie dabei sorgfältig bleibt. Das ist
+Was früher nur große Anbieter mit Hunderten Entwicklern bauen konnten, schafft heute eine kleine
+Gemeinschaft mit guten Werkzeugen und KI-Agenten. Das ist
 unsere Chance, nicht mehr abhängig zu sein: von Abos pro Nutzer, fremden Clouds und Preisen, die
 jedes Jahr steigen.
 
