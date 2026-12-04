@@ -6,7 +6,7 @@
 
 **Software, die dir gehört.**
 
-<sub>Software für den Mittelstand: aus echten Kundenprojekten, gebaut mit Community und Agenten, betrieben auf deinem Server</sub>
+<sub>Software für den Mittelstand: entstanden in Kundenprojekten, gemeinsam weitergebaut, betrieben auf deinem Server</sub>
 
 </div>
 
