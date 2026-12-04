@@ -12,8 +12,8 @@
 
 <br>
 
-Die Speicherstadt war ein Freihafen: Waren lagerten dort sicher, ohne fremden Zoll. Diese
-Organisation ist das für Software.
+Die Speicherstadt war ein Freihafen: Waren lagerten dort sicher, ohne fremden Zoll. Hier gilt das
+für Software.
 
 Wofür man früher Hunderte Entwickler brauchte, reicht heute eine kleine Gemeinschaft mit
 Agenten. Jedes Projekt hier begann bei einem Kunden, der seine
