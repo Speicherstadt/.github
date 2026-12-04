@@ -67,7 +67,7 @@ Dateien auf allen Rechnern im Betrieb aktuell halten, ohne Cloud und ohne Filese
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Speicherstadt/kennwort/stargazers"><img src="https://img.shields.io/github/stars/Speicherstadt/kennwort?style=flat&label=&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2Y1YzQ1MSIgZD0iTTggLjhsMi4yIDQuNiA1IC43LTMuNiAzLjUuOSA1TDggMTIuMmwtNC41IDIuNC45LTVMLjggNi4xbDUtLjd6Ii8%2BPC9zdmc%2B&labelColor=444&color=555" alt="Sterne auf GitHub" align="right"></a><img src="icons/kennwort.svg" width="28" height="28" alt="" align="top">&nbsp; <a href="https://github.com/Speicherstadt/kennwort">Kennwort</a></h3>
 <b>Passwörter und Zugänge fürs Team</b><br>
-Passwortmanager fürs Team: Zugänge zu Bank, Portalen und WLAN an einem Ort, Ende-zu-Ende-verschlüsselt mit Post-Quanten-Schutz, mit Browser-Erweiterung und Handy-App.<br><br>
+Passwortmanager fürs Team: Zugänge zu Bank, Portalen und WLAN, Ende-zu-Ende-verschlüsselt mit Post-Quanten-Schutz, mit Browser-Erweiterung und Handy-App.<br><br>
 <a href="https://kennwort.app/"><b>Webseite</b></a> · <a href="https://kennwort.app/demo/"><b>Demo</b></a> <img src="https://img.shields.io/badge/In%20Entwicklung-d0683f" alt="In Entwicklung" align="right">
 </td>
 </tr>
