@@ -17,7 +17,7 @@ Organisation ist das für Software.
 
 Was früher nur große Anbieter mit Hunderten Entwicklern bauen konnten, schafft heute eine kleine
 Gemeinschaft mit guten Werkzeugen und KI-Agenten. Jedes Projekt hier begann mit einem Kunden, der
-etwas brauchte. Daraus wird Software für alle: modern, offen, auf deinem eigenen Server.
+etwas brauchte. Weiter bauen wir es zusammen, als Community, damit es am Ende dir gehört.
 
 ## Die Lagerhäuser
 
