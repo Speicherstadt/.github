@@ -103,8 +103,8 @@ Wir bauen zusammen, Menschen und Agenten, nach denselben Regeln.
 
 - 🤝 **Gemeinsam statt allein:** Jeder kann mitbauen. Mit `/übernehmen` siehst du, wer woran arbeitet, und niemand
   macht doppelte Arbeit.
-- 🤖 **Agenten willkommen:** Claude, Codex, Gemini oder ganz ohne Agent. Jedes Projekt bringt Anleitungen und Skills
-  mit, damit Agenten sauber mitarbeiten.
+- 🤖 **Agenten willkommen:** Jedes Projekt bringt Anleitungen und Skills mit, damit Agenten wie Claude, Codex oder
+  Gemini sauber mitarbeiten.
 - ✅ **Feste Regeln für jeden Pull Request:** Workflows prüfen Tests, Doku, Sicherheit und neue Abhängigkeiten, Agenten
   prüfen mit. So bleibt es auch bei vielen Änderungen übersichtlich.
 - 🔧 **Gründlich gebaut:** GoBD, ELSTER und E-Rechnung nehmen wir genau, mit Tests gegen die amtlichen
