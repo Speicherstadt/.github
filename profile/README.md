@@ -72,7 +72,7 @@ Passwortmanager fürs Team: Bank, Portale und WLAN an einem Ort, Ende-zu-Ende-ve
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Speicherstadt/soll/stargazers"><img src="https://img.shields.io/github/stars/Speicherstadt/soll?style=flat&label=&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2Y1YzQ1MSIgZD0iTTggLjhsMi4yIDQuNiA1IC43LTMuNiAzLjUuOSA1TDggMTIuMmwtNC41IDIuNC45LTVMLjggNi4xbDUtLjd6Ii8%2BPC9zdmc%2B&labelColor=444&color=555" alt="Sterne auf GitHub" align="right"></a><img src="icons/soll.svg" width="28" height="28" alt="" align="top">&nbsp; <a href="https://github.com/Speicherstadt/soll">Soll</a></h3>
 <b>Zeiterfassung und Dienstplan</b><br>
-Arbeitszeit erfassen und Dienstplan schreiben: stempeln im Browser, am Handy oder am Tablet im Betrieb, Prüfung nach Arbeitszeitgesetz, Urlaub, Projektzeit und DATEV-Lohnexport.<br><br>
+Arbeitszeit und Dienstplan: stempeln im Browser, am Handy oder am Tablet im Betrieb, Prüfung nach Arbeitszeitgesetz, Urlaub, Projektzeit und DATEV-Lohnexport.<br><br>
 <a href="https://soll.work/"><b>Webseite</b></a> · <a href="https://soll.work/demo/"><b>Demo</b></a> <img src="https://img.shields.io/badge/In%20Entwicklung-d0683f" alt="In Entwicklung" align="right">
 </td>
 <td width="50%" valign="top">
