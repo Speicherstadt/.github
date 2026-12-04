@@ -16,7 +16,7 @@ Die Speicherstadt war ein Freihafen: Waren lagerten dort sicher, ohne fremden Zo
 Organisation ist das für Software.
 
 Was früher nur große Anbieter mit Hunderten Entwicklern bauen konnten, schafft heute eine kleine
-Gemeinschaft mit guten Werkzeugen und KI-Agenten. Jedes Projekt hier entstand, weil ein Kunde etwas
+Gemeinschaft mit guten Werkzeugen und Agenten. Jedes Projekt hier entstand, weil ein Kunde etwas
 brauchte, das es nur als Abo pro Nutzer gab oder nur in einer fremden Cloud. Weiter bauen wir es
 zusammen, als Community, damit es am Ende dir gehört.
 
