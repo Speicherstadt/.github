@@ -4,7 +4,7 @@
 
 # Speicherstadt
 
-**Software, die uns wieder gehört.**
+**Software, die dir gehört.**
 
 <sub>Software für den Mittelstand: aus echten Kundenprojekten, gebaut mit Community und Agenten, betrieben auf deinem Server</sub>
 
