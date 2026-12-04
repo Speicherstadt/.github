@@ -110,7 +110,7 @@ Wir bauen zusammen, Menschen und Agenten, nach denselben Regeln.
 - 🔧 **Gründlich gebaut:** GoBD, ELSTER und E-Rechnung nehmen wir genau, mit Tests gegen die amtlichen
   Vorgaben.
 
-Wie das genau läuft, steht in der **[Werkbank](https://github.com/Speicherstadt/werkbank)**.
+Wie das in der Praxis aussieht, zeigt **[Agentic Engineering bei Haben](https://haben.app/agentic-engineering.html)**.
 
 ## Selbst im Einsatz
 
