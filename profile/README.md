@@ -16,8 +16,8 @@ Die Speicherstadt war ein Freihafen: Waren lagerten dort sicher, ohne fremden Zo
 Organisation ist das für Software.
 
 Was früher nur große Anbieter mit Hunderten Entwicklern bauen konnten, schafft heute eine kleine
-Gemeinschaft mit guten Werkzeugen und KI-Agenten. Jedes Projekt hier begann mit einem Kunden, der etwas brauchte. Daraus wird Software für alle:
-modern, offen, auf deinem eigenen Server.
+Gemeinschaft mit guten Werkzeugen und KI-Agenten. Jedes Projekt hier begann mit einem Kunden, der
+etwas brauchte. Daraus wird Software für alle: modern, offen, auf deinem eigenen Server.
 
 ## Die Lagerhäuser
 
