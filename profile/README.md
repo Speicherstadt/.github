@@ -96,21 +96,6 @@ Holt Rechnungen von Amazon, eBay, GitHub, Cloudflare, Handyvertrag und Co. selbs
 </tr>
 </table>
 
-## Gebaut, um zusammenzuspielen
-
-- **Einmal anmelden:** Schreibzeug nutzt die Konten von Kontext und öffnet dort Anhänge und Dokumente.
-- **E-Rechnung durchgängig:** Haben und Schreibzeug lesen und schreiben ZUGFeRD mit demselben Code.
-- **Belege ohne Abtippen:** Abgeholt holt Rechnungen aus Online-Portalen und legt sie in Haben als Beleg an.
-- **Jedes Teil auch allein:** Du nimmst nur, was du brauchst.
-
-## Grundsätze
-
-- 📂 **Deine Daten bleiben bei dir:** auf deinem Server, in offenen Formaten, kein Cloud-Abo.
-- 🔓 **Open Source:** Du kannst den Code lesen, betreiben und verbessern.
-- 💶 **Keine Kosten pro Nutzer:** Ob 5 oder 500 Leute, der Server ist derselbe.
-- 🇩🇪 **Für den deutschen Alltag:** GoBD, ELSTER, E-Rechnung, GAEB, amtliche Koordinaten.
-- 🐳 **Läuft mit Docker:** auf jedem Linux-Server, NAS oder Mini-PC.
-
 ## Open Source, neu gedacht
 
 Wir bauen zusammen, Menschen und Agenten, nach denselben Regeln.
