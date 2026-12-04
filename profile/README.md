@@ -105,8 +105,8 @@ Wir bauen zusammen, Menschen und Agenten, nach denselben Regeln.
   macht doppelte Arbeit.
 - 🤖 **Agenten willkommen:** Jedes Projekt bringt Anleitungen und Skills mit, damit Agenten wie Claude, Codex oder
   Gemini sauber mitarbeiten.
-- ✅ **Feste Regeln für jeden Pull Request:** Workflows prüfen Tests, Doku, Sicherheit und neue Abhängigkeiten, Agenten
-  prüfen mit. So bleibt es auch bei vielen Änderungen übersichtlich.
+- ✅ **Kein Merge ohne Prüfung:** Jeder Pull Request durchläuft Tests, automatische Regelprüfungen und ein
+  Review durch Agenten.
 - 🔧 **Gründlich gebaut:** GoBD, ELSTER und E-Rechnung nehmen wir genau, mit Tests gegen die amtlichen
   Vorgaben.
 
