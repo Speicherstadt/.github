@@ -4,18 +4,24 @@
 
 # Speicherstadt
 
-**Software für den Mittelstand, entstanden aus echten Kundenprojekten, betrieben auf deinem Server.**
+**Software, die uns wieder gehört.**
 
-<sub>Selbst gehostet · Open Source · keine Kosten pro Nutzer · deine Daten lagern bei dir</sub>
+<sub>Aus echten Kundenprojekten · gebaut von einer Community mit Agenten · betrieben auf deinem Server</sub>
 
 </div>
 
 <br>
 
 Die Speicherstadt war ein Freihafen: Waren lagerten dort sicher, ohne fremden Zoll. Diese
-Organisation ist das für Software. Jedes Projekt hier entstand, weil ein Kunde etwas brauchte, das
-es nur als Abo pro Nutzer gab oder nur in einer fremden Cloud. Also bauen wir es selbst: modern,
-offen, auf deinem eigenen Server.
+Organisation ist das für Software.
+
+Die Karten werden gerade neu gemischt. Was früher nur große Anbieter mit Hunderten Entwicklern
+bauen konnten, schafft heute eine kleine Gemeinschaft mit guten Werkzeugen und KI-Agenten. Das ist
+unsere Chance, nicht mehr abhängig zu sein: von Abos pro Nutzer, fremden Clouds und Preisen, die
+jedes Jahr steigen.
+
+Jedes Projekt hier begann mit einem Kunden, der etwas brauchte. Daraus wird Software für alle:
+modern, offen, auf deinem eigenen Server.
 
 ## Die Lagerhäuser
 
@@ -104,16 +110,38 @@ Holt Rechnungen von Amazon, eBay, GitHub, Cloudflare, Handyvertrag und Co. selbs
 ## Grundsätze
 
 - 📂 **Deine Daten bleiben bei dir:** auf deinem Server, in offenen Formaten, kein Cloud-Abo.
-- 🔓 **Open Source:** Du kannst den Code lesen, betreiben und verbessern. Spiegel zum Lesen: [git.speicherstadt.org](https://git.speicherstadt.org/speicherstadt); Issues und Pull Requests bitte hier.
+- 🔓 **Open Source:** Du kannst den Code lesen, betreiben und verbessern.
 - 💶 **Keine Kosten pro Nutzer:** Ob 5 oder 500 Leute, der Server ist derselbe.
 - 🇩🇪 **Für den deutschen Alltag:** GoBD, ELSTER, E-Rechnung, GAEB, amtliche Koordinaten.
 - 🐳 **Läuft mit Docker:** auf jedem Linux-Server, NAS oder Mini-PC.
 
+## Open Source, neu gedacht
+
+Wir bauen zusammen, Menschen und Agenten, nach denselben Regeln.
+
+- 🤝 **Gemeinsam statt allein:** Jeder kann mitbauen. Mit `/übernehmen` siehst du, wer woran arbeitet, und niemand
+  macht doppelte Arbeit.
+- 🤖 **Agenten willkommen:** Claude, Codex, Gemini oder ganz ohne Agent. Jedes Projekt bringt Anleitungen und Skills
+  mit, damit Agenten sauber mitarbeiten.
+- ✅ **Feste Regeln für jeden Pull Request:** Workflows prüfen Tests, Doku, Sicherheit und neue Abhängigkeiten, Agenten
+  sehen sich jede Änderung zusätzlich an. So bleibt es auch bei vielen Änderungen übersichtlich.
+- 🔧 **Gründlich gebaut:** GoBD, ELSTER und E-Rechnung gibt es nicht ungefähr. Was ein Finanzamt prüft, prüfen wir
+  vorher selbst.
+
+Wie das genau läuft, steht in der **[Werkbank](https://github.com/Speicherstadt/werkbank)**.
+
+## Selbst im Einsatz
+
+Auch unsere eigene Infrastruktur läuft auf eigener Software: Unser Git-Spiegel
+**[git.speicherstadt.org](https://git.speicherstadt.org/speicherstadt)** ist ein Forgejo mit
+**[Verzweigt](https://github.com/Speicherstadt/verzweigt)** als Oberfläche. Issues und Pull Requests bitte weiter hier
+auf GitHub.
+
 ## Für IT-Dienstleister und Hoster
 
-Wer die Apps bei seinen Kunden einrichtet und betreut, kann Partner werden: Anfragen aus der Region, direkter Draht
-zur Entwicklung, Hilfe beim Umzug, Schulung und Entwicklung im Auftrag. Die Apps gibt es außerdem im gehosteten Betrieb.
-Mehr unter **[speicherstadt.org/partner](https://speicherstadt.org/partner/)**.
+Du richtest die Apps bei Kunden ein und betreust sie? Dann kannst du Partner werden: Anfragen aus deiner Region,
+direkter Draht zur Entwicklung, Hilfe beim Umzug und Entwicklung im Auftrag. Die Apps gibt es außerdem im gehosteten
+Betrieb. Mehr unter **[speicherstadt.org/partner](https://speicherstadt.org/partner/)**.
 
 <br>
 
