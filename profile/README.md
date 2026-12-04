@@ -4,7 +4,7 @@
 
 # Speicherstadt
 
-**Software, die uns wieder gehört.**
+**Software, die dir gehört.**
 
 <sub>Software für den Mittelstand: aus echten Kundenprojekten, gebaut mit Community und Agenten, betrieben auf deinem Server</sub>
 
@@ -15,10 +15,10 @@
 Die Speicherstadt war ein Freihafen: Waren lagerten dort sicher, ohne fremden Zoll. Diese
 Organisation ist das für Software.
 
-Was früher nur große Anbieter mit Hunderten Entwicklern bauen konnten, schafft heute eine kleine
-Gemeinschaft mit guten Werkzeugen und KI-Agenten. Jedes Projekt hier entstand, weil ein Kunde etwas
-brauchte, das es nur als Abo pro Nutzer gab oder nur in einer fremden Cloud. Weiter bauen wir es
-zusammen, als Community, damit es am Ende dir gehört.
+Wofür man früher Hunderte Entwickler brauchte, reicht heute eine kleine Gemeinschaft mit
+Agenten. Jedes Projekt hier begann bei einem Kunden, der seine
+Daten nicht in fremde Hände geben wollte. Inzwischen bauen viele gemeinsam
+daran weiter, und das Ergebnis gehört dir.
 
 ## Die Lagerhäuser
 
