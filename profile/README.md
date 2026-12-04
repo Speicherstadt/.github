@@ -6,7 +6,7 @@
 
 **Software, die uns wieder gehört.**
 
-<sub>Aus echten Kundenprojekten · gebaut von einer Community mit Agenten · betrieben auf deinem Server</sub>
+<sub>Software für den Mittelstand: aus echten Kundenprojekten, gebaut mit Community und Agenten, betrieben auf deinem Server</sub>
 
 </div>
 
@@ -16,7 +16,8 @@ Die Speicherstadt war ein Freihafen: Waren lagerten dort sicher, ohne fremden Zo
 Organisation ist das für Software.
 
 Die Karten werden gerade neu gemischt. Was früher nur große Anbieter mit Hunderten Entwicklern
-bauen konnten, schafft heute eine kleine Gemeinschaft mit guten Werkzeugen und KI-Agenten. Das ist
+bauen konnten, schafft heute eine kleine Gemeinschaft mit guten Werkzeugen und KI-Agenten, wenn
+sie dabei sorgfältig bleibt. Das ist
 unsere Chance, nicht mehr abhängig zu sein: von Abos pro Nutzer, fremden Clouds und Preisen, die
 jedes Jahr steigen.
 
@@ -124,9 +125,9 @@ Wir bauen zusammen, Menschen und Agenten, nach denselben Regeln.
 - 🤖 **Agenten willkommen:** Claude, Codex, Gemini oder ganz ohne Agent. Jedes Projekt bringt Anleitungen und Skills
   mit, damit Agenten sauber mitarbeiten.
 - ✅ **Feste Regeln für jeden Pull Request:** Workflows prüfen Tests, Doku, Sicherheit und neue Abhängigkeiten, Agenten
-  sehen sich jede Änderung zusätzlich an. So bleibt es auch bei vielen Änderungen übersichtlich.
-- 🔧 **Gründlich gebaut:** GoBD, ELSTER und E-Rechnung gibt es nicht ungefähr. Was ein Finanzamt prüft, prüfen wir
-  vorher selbst.
+  prüfen mit. So bleibt es auch bei vielen Änderungen übersichtlich.
+- 🔧 **Gründlich gebaut:** GoBD, ELSTER und E-Rechnung nehmen wir genau, mit Tests gegen die amtlichen
+  Vorgaben.
 
 Wie das genau läuft, steht in der **[Werkbank](https://github.com/Speicherstadt/werkbank)**.
 
