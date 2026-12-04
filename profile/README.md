@@ -12,8 +12,8 @@
 
 <br>
 
-Die Speicherstadt war ein Freihafen: Waren lagerten dort sicher, ohne fremden Zoll. Diese
-Organisation ist das für Software.
+Die Speicherstadt war ein Freihafen: Waren lagerten dort sicher, ohne fremden Zoll. Hier gilt das
+für Software.
 
 Wofür man früher Hunderte Entwickler brauchte, reicht heute eine kleine Gemeinschaft mit
 Agenten. Jedes Projekt hier begann bei einem Kunden, der seine
@@ -103,14 +103,14 @@ Wir bauen zusammen, Menschen und Agenten, nach denselben Regeln.
 
 - 🤝 **Gemeinsam statt allein:** Jeder kann mitbauen. Mit `/übernehmen` siehst du, wer woran arbeitet, und niemand
   macht doppelte Arbeit.
-- 🤖 **Agenten willkommen:** Claude, Codex, Gemini oder ganz ohne Agent. Jedes Projekt bringt Anleitungen und Skills
-  mit, damit Agenten sauber mitarbeiten.
-- ✅ **Feste Regeln für jeden Pull Request:** Workflows prüfen Tests, Doku, Sicherheit und neue Abhängigkeiten, Agenten
-  prüfen mit. So bleibt es auch bei vielen Änderungen übersichtlich.
+- 🤖 **Agenten willkommen:** Jedes Projekt bringt Anleitungen und Skills mit, damit Agenten wie Claude, Codex oder
+  Gemini sauber mitarbeiten.
+- ✅ **Kein Merge ohne Prüfung:** Jeder Pull Request durchläuft Tests, automatische Regelprüfungen und ein
+  Review durch Agenten.
 - 🔧 **Gründlich gebaut:** GoBD, ELSTER und E-Rechnung nehmen wir genau, mit Tests gegen die amtlichen
   Vorgaben.
 
-Wie das genau läuft, steht in der **[Werkbank](https://github.com/Speicherstadt/werkbank)**.
+Wie das in der Praxis aussieht, zeigt **[Agentic Engineering bei Haben](https://haben.app/agentic-engineering.html)**.
 
 ## Selbst im Einsatz
 
