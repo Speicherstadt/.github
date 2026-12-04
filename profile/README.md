@@ -17,8 +17,8 @@ Organisation ist das für Software.
 
 Was früher nur große Anbieter mit Hunderten Entwicklern bauen konnten, schafft heute eine kleine
 Gemeinschaft mit guten Werkzeugen und Agenten. Jedes Projekt hier begann bei einem Kunden, der seine
-Daten nicht in fremde Hände geben wollte. Weiter bauen wir es
-zusammen, als Community, damit es am Ende dir gehört.
+Daten nicht in fremde Hände geben wollte. Jetzt bauen viele als Community
+daran weiter, und das Ergebnis gehört dir.
 
 ## Die Lagerhäuser
 
