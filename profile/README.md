@@ -112,6 +112,18 @@ Speicherstadt ist keine Firma, sondern eine Idee, an der jeder mitbauen kann. Me
 
 Wie das in der Praxis aussieht, zeigt **[Agentic Engineering bei Haben](https://haben.app/agentic-engineering.html)**.
 
+## Das Fundament
+
+Was mehrere Apps teilen, liegt an einer Stelle:
+
+- 🧱 **[Bausteine](https://github.com/Speicherstadt/bausteine):** Code, den mehrere Apps brauchen, etwa Anmeldung,
+  Mailversand, E-Rechnung und GoBD-Archiv. Einmal gebaut, in jeder App eingebunden.
+- 🛠️ **[Werkbank](https://github.com/Speicherstadt/werkbank):** wie wir zusammenarbeiten: Regeln für Pull Requests,
+  das Board, `/übernehmen` und die Skills für Agenten.
+- ⚙️ **[Workflows](https://github.com/firsttris/workflows):** wie gebaut und veröffentlicht wird: Images, Releases,
+  Screenshots und die Renovate-Einstellungen. Liegt bei firsttris, weil auch Projekte außerhalb der Speicherstadt sie
+  nutzen.
+
 ## Selbst im Einsatz
 
 Auch unsere eigene Infrastruktur läuft auf eigener Software: Unser Git-Spiegel
