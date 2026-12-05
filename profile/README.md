@@ -99,7 +99,7 @@ Holt Rechnungen aus Online-Portalen wie Amazon, eBay oder dem Handyvertrag ab, p
 
 ## Open Source, neu gedacht
 
-Wir bauen zusammen, Menschen und Agenten, nach denselben Regeln.
+Speicherstadt ist keine Firma, sondern eine Idee, an der jeder mitbauen kann. Menschen und Agenten, nach denselben Regeln.
 
 - 🤝 **Gemeinsam statt allein:** Jeder kann mitbauen. Mit `/übernehmen` siehst du, wer woran arbeitet, und niemand
   macht doppelte Arbeit.
