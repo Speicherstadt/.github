@@ -15,7 +15,7 @@
 Die Speicherstadt war ein Freihafen: Waren lagerten dort sicher, ohne fremden Zoll. Hier gilt das
 für Software.
 
-Wofür man früher Hunderte Entwickler brauchte, reicht heute eine kleine Gemeinschaft mit
+Wofür man früher große Entwicklerteams brauchte, reicht heute eine kleine Gemeinschaft mit
 Agenten. Jedes Projekt hier begann bei einem Kunden, der seine
 Daten nicht in fremde Hände geben wollte. Inzwischen bauen viele gemeinsam
 daran weiter, und das Ergebnis gehört dir.
@@ -79,20 +79,10 @@ Arbeitszeit erfassen und Dienstplan schreiben: stempeln im Browser, am Handy ode
 <a href="https://soll.work/"><b>Webseite</b></a> · <a href="https://soll.work/demo/"><b>Demo</b></a> <img src="https://img.shields.io/badge/In%20Entwicklung-d0683f" alt="In Entwicklung" align="right">
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Speicherstadt/steuerzentrale/stargazers"><img src="https://img.shields.io/github/stars/Speicherstadt/steuerzentrale?style=flat&label=&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2Y1YzQ1MSIgZD0iTTggLjhsMi4yIDQuNiA1IC43LTMuNiAzLjUuOSA1TDggMTIuMmwtNC41IDIuNC45LTVMLjggNi4xbDUtLjd6Ii8%2BPC9zdmc%2B&labelColor=444&color=555" alt="Sterne auf GitHub" align="right"></a><img src="icons/steuerzentrale.svg" width="28" height="28" alt="" align="top">&nbsp; <a href="https://github.com/Speicherstadt/steuerzentrale">Steuerzentrale</a></h3>
-<b>Betrieb für alle Speicherstadt-Apps</b><br>
-Betreibt alle Apps an einer Stelle: installieren, aktualisieren, sichern und überwachen, auf deinen eigenen Servern und denen deiner Kunden.<br><br>
-<a href="https://speicherstadt.org/steuerzentrale/"><b>Webseite</b></a> · <a href="https://speicherstadt.org/steuerzentrale/demo/"><b>Demo</b></a> <img src="https://img.shields.io/badge/In%20Entwicklung-d0683f" alt="In Entwicklung" align="right">
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <h3><a href="https://github.com/Speicherstadt/abgeholt/stargazers"><img src="https://img.shields.io/github/stars/Speicherstadt/abgeholt?style=flat&label=&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2Y1YzQ1MSIgZD0iTTggLjhsMi4yIDQuNiA1IC43LTMuNiAzLjUuOSA1TDggMTIuMmwtNC41IDIuNC45LTVMLjggNi4xbDUtLjd6Ii8%2BPC9zdmc%2B&labelColor=444&color=555" alt="Sterne auf GitHub" align="right"></a><img src="icons/abgeholt.svg" width="28" height="28" alt="" align="top">&nbsp; <a href="https://github.com/Speicherstadt/abgeholt">Abgeholt</a></h3>
 <b>Rechnungen aus Online-Portalen abholen</b><br>
 Holt Rechnungen aus Online-Portalen wie Amazon, eBay oder dem Handyvertrag ab, per API oder im Browser, und reicht sie an Haben oder jede andere App weiter. Die Alternative zu GetMyInvoices: ohne Abo, und deine Zugänge bleiben bei dir.<br><br>
 <a href="https://speicherstadt.org/abgeholt/"><b>Webseite</b></a> · <a href="https://speicherstadt.org/abgeholt/demo/"><b>Demo</b></a> <img src="https://img.shields.io/badge/In%20Entwicklung-d0683f" alt="In Entwicklung" align="right">
-</td>
-<td width="50%" valign="top">
 </td>
 </tr>
 </table>
@@ -128,8 +118,9 @@ Was mehrere Apps teilen, liegt an einer Stelle:
 
 Auch unsere eigene Infrastruktur läuft auf eigener Software: Unser Git-Spiegel
 **[git.speicherstadt.org](https://git.speicherstadt.org/speicherstadt)** ist ein Forgejo mit
-**[Verzweigt](https://github.com/Speicherstadt/verzweigt)** als Oberfläche. Issues und Pull Requests bitte weiter hier
-auf GitHub.
+**[Verzweigt](https://github.com/Speicherstadt/verzweigt)** als Oberfläche, und unsere Server betreiben wir mit der
+**[Steuerzentrale](https://github.com/Speicherstadt/steuerzentrale)**, die alle Apps an einer Stelle installiert,
+aktualisiert, sichert und überwacht. Issues und Pull Requests bitte weiter hier auf GitHub.
 
 ## Für IT-Dienstleister und Hoster
 
