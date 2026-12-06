@@ -6,7 +6,7 @@
 
 **Software, die dir gehört.**
 
-<sub>Software für den Mittelstand: entstanden in Kundenprojekten, gemeinsam weitergebaut, betrieben auf deinem Server</sub>
+<sub>Keine Firma, sondern eine Idee: Buchhaltung, Mail, Dokumente und alles, was dein Betrieb sonst braucht, gemeinsam gebaut und offen für alle</sub>
 
 </div>
 
@@ -89,7 +89,7 @@ Holt Rechnungen von Amazon, eBay oder dem Handyvertrag ab und reicht sie an Habe
 
 ## Open Source, neu gedacht
 
-Speicherstadt ist keine Firma, sondern eine Idee, an der jeder mitbauen kann. Menschen und Agenten, nach denselben Regeln.
+Menschen und Agenten bauen gemeinsam, nach denselben Regeln.
 
 - 🤝 **Gemeinsam statt allein:** Jeder kann mitbauen. Mit `/übernehmen` siehst du, wer woran arbeitet, und niemand
   macht doppelte Arbeit.
