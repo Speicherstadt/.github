@@ -81,7 +81,7 @@ Arbeitszeit erfassen und Dienstplan schreiben: stempeln im Browser, am Handy ode
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Speicherstadt/abgeholt/stargazers"><img src="https://img.shields.io/github/stars/Speicherstadt/abgeholt?style=flat&label=&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2Y1YzQ1MSIgZD0iTTggLjhsMi4yIDQuNiA1IC43LTMuNiAzLjUuOSA1TDggMTIuMmwtNC41IDIuNC45LTVMLjggNi4xbDUtLjd6Ii8%2BPC9zdmc%2B&labelColor=444&color=555" alt="Sterne auf GitHub" align="right"></a><img src="icons/abgeholt.svg" width="28" height="28" alt="" align="top">&nbsp; <a href="https://github.com/Speicherstadt/abgeholt">Abgeholt</a></h3>
 <b>Rechnungen aus Online-Portalen abholen</b><br>
-Holt Rechnungen aus Online-Portalen wie Amazon, eBay oder dem Handyvertrag ab, per API oder im Browser, und reicht sie an Haben oder jede andere App weiter. Die Alternative zu GetMyInvoices: ohne Abo, und deine Zugänge bleiben bei dir.<br><br>
+Holt Rechnungen von Amazon, eBay oder dem Handyvertrag ab und reicht sie an Haben weiter. Wie GetMyInvoices, aber ohne Abo, und deine Zugänge bleiben bei dir.<br><br>
 <a href="https://speicherstadt.org/abgeholt/"><b>Webseite</b></a> · <a href="https://speicherstadt.org/abgeholt/demo/"><b>Demo</b></a> <img src="https://img.shields.io/badge/In%20Entwicklung-d0683f" alt="In Entwicklung" align="right">
 </td>
 </tr>
